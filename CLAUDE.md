@@ -14,7 +14,7 @@ Thumbla is a versatile image processing microservice written in Go that provides
 
 ## Tech Stack
 
-- **Language:** Go 1.25.1
+- **Language:** Go 1.27
 - **Web Framework:** Echo v4 (labstack/echo/v4)
 - **CLI:** Kingpin v2
 - **Image Processing:** Multiple libraries including bild, oksvg, go-webp
